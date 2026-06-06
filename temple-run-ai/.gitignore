@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment Variables
+.env
+
+# MediaPipe cache
+*.tflite
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# Game assets exports
+assets/generated/
+
+# Python packaging
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
